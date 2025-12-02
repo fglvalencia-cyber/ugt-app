@@ -1,0 +1,8 @@
+workflows:
+  build_apk:
+    name: Build APK
+    scripts:
+      - flutter pub get
+      - flutter build apk --release
+    artifacts:
+      - build/app/outputs/flutter-apk/app-release.apk
